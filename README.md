@@ -89,7 +89,7 @@ See the Mulan PubL v2 for more details.
 - Chen Jing
 - Yan Zhikang
 ## 6. 📎 Citing BDiff
-We have conducted a comprehensive evaluation experiment on BDiff, with detailed results available in our paper: [https://doi.org/10.1145/3832783.3837431](https://doi.org/10.1145/3832783.3837431). We are glad if you cite the relevant article in the following bibtex:
+We have conducted a comprehensive evaluation experiment on BDiff, with detailed results available in our ASE2026 paper: [https://doi.org/10.1145/3832783.3837431](https://doi.org/10.1145/3832783.3837431). We are glad if you cite the relevant article in the following bibtex:
 ```bibtex
 @inproceedings{10.1145/3832783.3837431,
 author = {Lu, Yao and Liu, Wanwei and Zhang, Tanghaoran and Yang, Kang and Zhang, Yang and Xu, Wenyu and Sun, Longfei and Mao, Xinjun and Gao, Shuzheng and Lyu, Michael R.},
